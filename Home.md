@@ -1,4 +1,4 @@
-Building upon our previous discussions, this document delves into the theoretical foundations underpinning the Quantum Framework, emphasizing its alignment with concepts from hyperdimensional computing and vector symbolic architectures (VSAs).
+This document delves into the theoretical foundations underpinning the Quantum Framework, emphasizing its alignment with concepts from hyperdimensional computing and vector symbolic architectures (VSAs).
 
 **1. High-Dimensional Vector Spaces in AI**
 
